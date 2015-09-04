@@ -16,7 +16,7 @@
 
 * For each VX_CHANNEL_X the Image object has a channel_x property that will create a ChannelExtractNode and return it’s virtual output images.
 
-* A lot of the python special methods (__add__, __mul__, ...) are Implemented on the Image objects to allow numpy style expressions to be used to create nodes.
+* A lot of the python special methods (`__add__`, `__mul__`, ...) are Implemented on the Image objects to allow numpy style expressions to be used to create nodes.
 
 As an example here is a graph that calculates the squared magnitude in a 32 bit unsigned image:
 
