@@ -6,10 +6,10 @@
 
 * Add an early_verify param to the Graph constructor. If early_verify is True a partial verification will be performed as the nodes are created. This allows most errors to be detected at this time and raised as exceptions. The tracebacks of those exceptions will point to the line producing the erroneous node. This simplifies debugging a lot. Can this be implemented by calling verify after each added node? Or could we use the log callback as sugested on the openvx forum: 
 
-    You have a way to get some messages from the OpenVX implementation: you can register a log callback with     
-    vxRegisterLogCallback. The messages are not standardized, but an OpenVX implementation can return more 
-    detailed information about error. The callback gets as parameter the reference of an object that will, in 
-    most of cases, be the object causing the issue.
+        You have a way to get some messages from the OpenVX implementation: you can register a log callback with     
+        vxRegisterLogCallback. The messages are not standardized, but an OpenVX implementation can return more 
+        detailed information about error. The callback gets as parameter the reference of an object that will, in 
+        most of cases, be the object causing the issue.
 
 We'll need to keep track of where (.py file and line number) each node was created.
 
