@@ -27,6 +27,8 @@
 
 * A lot of the python special methods (`__add__`, `__mul__`, ...) are Implemented on the Image objects to allow numpy style expressions to be used to create nodes.
 
+* Numpy integration: simple interface for passing data (Images, LUT, Distribution, ...) to/from ndarray's with as little copying as possible. 
+
 As an example here is a graph that calculates the squared magnitude in a 32 bit unsigned image:
 
 
