@@ -6,7 +6,7 @@
 
 * Normal python properties instead of the QueyXxx and SetXxxAttribute functions.
 
-* The Graph objects are context manager that support the with statement as shown in the example below. It is not only a convenience to not have to pass the graph object around. It is required to allow us to use the syntax `out = in1 + in2` instead of `vxAddNode(graph, in1, in2, policy, out)`. In the first case the policy will be given a default value which can later be changed used `out.producer.policy = ...`.
+* The Graph objects are context manager that support the `with` statement as shown in the example below. It is not only a convenience to not have to pass the graph object around. It is required to allow us to use the syntax `out = in1 + in2` instead of `vxAddNode(graph, in1, in2, policy, out)`. In the first case the policy will be given a default value which can later be changed used `out.producer.policy = ...`.
 
 * Add an early_verify param to the Graph constructor. If early_verify is True a partial verification will be performed as the nodes are created. This allows most errors to be detected at this time and raised as exceptions. The tracebacks of those exceptions will point to the line producing the erroneous node. This simplifies debugging a lot. Can this be implemented by calling verify after each added node? Or could we use the log callback as sugested on the openvx forum: 
 
