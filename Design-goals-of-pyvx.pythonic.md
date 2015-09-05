@@ -13,7 +13,7 @@
         detailed information about error. The callback gets as parameter the reference of an object that will, in 
         most of cases, be the object causing the issue.
 
-We'll need to keep track of where (.py file and line number) each node was created.
+  We'll need to keep track of where (.py file and line number) each node was created.
 
 * The Image objects have width, height and color properties than can be adjusted at any time before the verification phase. 
 
