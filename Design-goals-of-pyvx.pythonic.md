@@ -4,6 +4,8 @@
 
  * Memory management: the Node will allocate the output image and not gone get it as input argument. For each vxXxxNode there is a Xxx() function that has only the input arguments of vxXxxNode. This function will create a 0x0 virtual image with color DF_IMAGE_VIRT for each of the output and inout arguments. Then it will call vxXxxNode and return the created images. Also, most non-image input arguments have been given default values and can be skipped.
 
+* Normal python properties instead of the QueyXxx and SetXxxAttribute functions.
+
 * Add an early_verify param to the Graph constructor. If early_verify is True a partial verification will be performed as the nodes are created. This allows most errors to be detected at this time and raised as exceptions. The tracebacks of those exceptions will point to the line producing the erroneous node. This simplifies debugging a lot. Can this be implemented by calling verify after each added node? Or could we use the log callback as sugested on the openvx forum: 
 
         You have a way to get some messages from the OpenVX implementation: you can register a log callback with     
