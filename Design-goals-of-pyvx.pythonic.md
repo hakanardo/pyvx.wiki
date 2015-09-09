@@ -51,7 +51,7 @@ As an example here is a graph that calculates the squared magnitude in a 32 bit 
             name = "com.example.mykernel"
             enum = vx.KERNEL_BASE(vx.ID_DEFAULT, 42)
 
-            def kernel(self, node, parameters, num):
+            def kernel(self, node, parameters):
                 pass
 
             def input_validate(self, node, index):
