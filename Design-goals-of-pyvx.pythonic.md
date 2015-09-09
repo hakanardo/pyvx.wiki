@@ -42,3 +42,29 @@ As an example here is a graph that calculates the squared magnitude in a 32 bit 
         mag.force()
     g.verify()
     g.process()
+
+`Kernel` class for creating extention modules with user kernels like this:
+
+        from pyvx import Kernel, vx, Publisher
+
+        class MyKernel(Kernel):
+            name = "com.example.mykernel"
+            enum = vx.KERNEL_BASE(vx.ID_DEFAULT, 42)
+
+            def kernel(self, node, parameters, num):
+                pass
+
+            def input_validate(self, node, index):
+                pass
+
+            def output_validat(self, node, index, meta):
+                pass
+
+            def initialize(self, node, parameters):
+                pass
+
+            def deinitialize(self, node, parameters):
+                pass
+
+        PublishKernels = Publisher(locals())
+
